@@ -1,0 +1,40 @@
+06:45:02 budget (App token, limit 15000): core 14018, graphql 9857, queue 8, busy 12/50
+06:45:02 review disk: 7365 MB free, checkout budget 50
+06:45:02 budget pace: 45 calls/min, 34 min to reset, slots allowed 16
+06:45:10 merger: prepared sparse checkout for slot 13
+credit retries: 20 attempted, 13 acknowledged, 10/10 batched inputs in this group
+dedicated writer credits: 0/0 acknowledged
+06:45:17 budget (App token, limit 15000): core 13996, graphql 9855, queue 8, busy 13/50
+06:45:17 review disk: 7402 MB free, checkout budget 50
+06:45:17 budget pace: 59 calls/min, 34 min to reset, slots allowed 16
+durable writer: selection 0/32, scanned=90 blocked=90, stop=queue-exhausted
+06:45:33 budget (App token, limit 15000): core 13989, graphql 9855, queue 4, busy 13/50
+06:45:33 review disk: 7091 MB free, checkout budget 50
+06:45:33 budget pace: 48 calls/min, 33 min to reset, slots allowed 16
+06:45:37 merger: prepared sparse checkout for slot 14
+dedicated writer credits: 0/0 acknowledged
+durable writer: selection 0/32, scanned=92 blocked=92, stop=queue-exhausted
+credit retries: 30 attempted, 21 acknowledged, 10/10 batched inputs in this group
+06:45:43 credit retry pass: 12277 waiting, 30 attempted: ok=21 step_not_registered_yet=7 final=1 trusted_caller_required=1
+06:45:47 budget (App token, limit 15000): core 13980, graphql 9855, queue 4, busy 12/50
+06:45:47 review disk: 6983 MB free, checkout budget 50
+06:45:47 budget pace: 44 calls/min, 33 min to reset, slots allowed 16
+merger: deferring checkout copy (6982 MiB free, 9736 MiB needed with reserve)
+06:45:56 writer head: use #200690 matched=no ms=3048
+dedicated writer credits: 0/0 acknowledged
+06:46:01 budget (App token, limit 15000): core 13974, graphql 9854, queue 1, busy 14/50
+06:46:01 review disk: 6963 MB free, checkout budget 50
+06:46:01 budget pace: 37 calls/min, 33 min to reset, slots allowed 16
+06:46:02 merger: prepared sparse checkout for slot 15
+06:46:17 budget (App token, limit 15000): core 13970, graphql 9854, queue 1, busy 8/50
+06:46:17 review disk: 7036 MB free, checkout budget 50
+06:46:17 budget pace: 29 calls/min, 33 min to reset, slots allowed 16
+dedicated writer credits: 0/0 acknowledged
+durable writer: selection 0/32, scanned=99 blocked=99, stop=queue-exhausted
+06:46:24 merger: prepared sparse checkout for slot 16
+durable writer: selection 0/32, scanned=103 blocked=103, stop=queue-exhausted
+06:46:32 budget (App token, limit 15000): core 13966, graphql 9854, queue 0, busy 4/50
+06:46:32 review disk: 6991 MB free, checkout budget 50
+06:46:32 budget pace: 24 calls/min, 32 min to reset, slots allowed 16
+durable writer: selection 0/32, scanned=104 blocked=104, stop=queue-exhausted
+dedicated writer credits: 0/0 acknowledged
